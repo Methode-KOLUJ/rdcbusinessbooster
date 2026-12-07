@@ -137,13 +137,13 @@ const About = () => {
         </div>
 
         {/* Mission */}
-        <div className="mb-24 items-center text-center overflow-hidden rounded-lg bg-blue-700 p-10 text-white shadow-2xl shadow-brand-600/20 sm:p-14">
+        {/* <div className="mb-24 items-center text-center overflow-hidden rounded-lg bg-blue-700 p-10 text-white shadow-2xl shadow-brand-600/20 sm:p-14">
           <p className="max-w-6xl text-center text-lg sm:text-xl md:text-2xl font-extralight leading-snug">
             Notre mission est de faire de la jeunesse congolaise une force entrepreneuriale au
             service de la souveraineté alimentaire de la Nation, conformément à la vision du Chef de l&apos;État, SEM Félix Antoine
             Tshisekedi.
           </p>
-        </div>
+        </div> */}
 
         {/* Pourquoi ce programme existe */}
         <div className="mb-24">
