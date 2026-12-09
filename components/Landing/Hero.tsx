@@ -18,8 +18,8 @@ const Hero = () => {
       <div className="relative z-10 mx-auto max-w-6xl px-6 text-center mt-12 md:mt-20 lg:mt-28">
 
         <h1 className="uppercase mb-6 text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-black leading-tight tracking-tight text-white">
-          RDC Agro Business 
-          <span className="block text-accent text-5xl sm:text-6xl md:text-7xl">Booster 2026</span>
+          RDC Agro 
+          <span className="block text-accent text-5xl sm:text-6xl md:text-7xl lg:text-8xl">Business booster</span>
         </h1>
 
         <p className="hidden md:block mx-auto mb-10 max-w-4xl text-lg leading-relaxed text-white/90 sm:text-xl md:text-2xl">

@@ -3,7 +3,7 @@
 import { useState } from "react";
 import Link from "next/link";
 
-const provinces = ["Kinshasa", "Haut-Katanga"];
+const provinces = ["Kinshasa", "Haut-Katanga (Lubumbashi)"];
 
 type FormState = {
   nom: string;

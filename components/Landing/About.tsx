@@ -106,7 +106,7 @@ const About = () => {
               Qui est derrière ce programme ?
             </h3>
             <p className="text-lg lg:text-xl leading-relaxed text-foreground/70">
-              <span className="font-mono"> RDC Agro Business Booster 2026</span> est un programme
+              <span className="font-mono"> RDC Agro Business Booster</span> est un programme
               d&apos;appui créé et opéré par{" "}
               <span className="font-mono">AGANO Services &amp; Consultances Sarl</span>, une
               société de droit congolais spécialisée dans l&apos;accompagnement
